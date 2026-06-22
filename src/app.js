@@ -17,77 +17,30 @@ const userSuggestion = document.getElementById("suggestion");
 const formSug = document.getElementById("formSug");
 
 // Cambios de página
+// Nerfeado por el bien de la trama 
 loopBtn.addEventListener("click", () => {
-    page_1.classList.remove("show");
-    page_1.addEventListener('transitionend', () => {
-        page_1.classList.add("d-none");
-        page_2.classList.remove("d-none");
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                page_2.classList.add("show");
-            })
-        })
-    }, { once: true })
+    page_1.classList.add("d-none");
+    page_2.classList.remove("d-none");
 })
 sugBtn.addEventListener("click", () => {
-    page_2.classList.remove("show");
-    page_2.addEventListener('transitionend', () => {
-        page_2.classList.add("d-none");
-        page_3.classList.remove("d-none");
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                page_3.classList.add("show");
-            })
-        })
-    }, { once: true })
+    page_2.classList.add("d-none");
+    page_3.classList.remove("d-none");
 })
 viewAll.addEventListener("click", () => {
-    page_2.classList.remove("show");
-    page_2.addEventListener('transitionend', () => {
-        page_2.classList.add("d-none");
-        page_5.classList.remove("d-none");
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                page_5.classList.add("show");
-            })
-        })
-    }, { once: true })
+    page_2.classList.add("d-none");
+    page_5.classList.remove("d-none");
 })
 bckToPg2.addEventListener("click", () => {
-    page_5.classList.remove("show");
-    page_5.addEventListener('transitionend', () => {
-        page_5.classList.add("d-none");
-        page_2.classList.remove("d-none");
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                page_2.classList.add("show");
-            })
-        })
-    }, { once: true })
+    page_5.classList.add("d-none");
+    page_2.classList.remove("d-none");
 })
 otherSuggBtn.addEventListener("click", () => {
-    page_4.classList.remove("show");
-    page_4.addEventListener('transitionend', () => {
-        page_4.classList.add("d-none");
-        page_3.classList.remove("d-none");
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                page_3.classList.add("show");
-            })
-        })
-    }, { once: true })
+    page_4.classList.add("d-none");
+    page_3.classList.remove("d-none");
 })
 reStartBtn.addEventListener("click", () => {
-    page_4.classList.remove("show");
-    page_4.addEventListener('transitionend', () => {
-        page_4.classList.add("d-none");
-        page_1.classList.remove("d-none");
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                page_1.classList.add("show");
-            })
-        })
-    }, { once: true })
+    page_4.classList.add("d-none");
+    page_1.classList.remove("d-none");
 })
 
 // Lógica de arrays en loops
@@ -140,18 +93,11 @@ formSug.addEventListener("submit", (newSug) => {
         resetRequest.classList.add("d-none");
     });
     const randomRequest = [Math.floor(Math.random() * request.length)]
-    page_3.classList.remove("show");
-    page_3.addEventListener('transitionend', () => {
-        page_3.classList.add("d-none");
-        page_4.classList.remove("d-none");
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                page_4.classList.add("show");
-                request[randomRequest].classList.remove("d-none")
-            })
-        })
-    }, {once: true})
-});
+    page_3.classList.add("d-none");
+    page_4.classList.remove("d-none");
+    request[randomRequest].classList.remove("d-none")
+})
+
 
 
 
